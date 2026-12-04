@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-03T14:06:50.479638+00:00",
+  "generated_at_utc": "2026-12-04T09:22:58.549276+00:00",
   "leo": {
     "objects": [
       {
@@ -9,7 +9,7 @@
         "perigee_km": 0.0,
         "apogee_km": 0.0,
         "inclination_deg": 51.631,
-        "tle_age_hours": 12.44
+        "tle_age_hours": 11.59
       },
       {
         "norad_id": "39084",
@@ -18,7 +18,7 @@
         "perigee_km": 0.0,
         "apogee_km": 0.0,
         "inclination_deg": 98.2129,
-        "tle_age_hours": 8.67
+        "tle_age_hours": 11.46
       },
       {
         "norad_id": "43013",
@@ -26,8 +26,8 @@
         "object_type": "PAYLOAD",
         "perigee_km": 0.0,
         "apogee_km": 0.0,
-        "inclination_deg": 98.7373,
-        "tle_age_hours": 8.43
+        "inclination_deg": 98.7374,
+        "tle_age_hours": 12.47
       },
       {
         "norad_id": "49260",
@@ -36,7 +36,7 @@
         "perigee_km": 0.0,
         "apogee_km": 0.0,
         "inclination_deg": 98.2109,
-        "tle_age_hours": 9.5
+        "tle_age_hours": 17.23
       }
     ],
     "conjunctions": []
@@ -50,7 +50,7 @@
         "perigee_km": 0.0,
         "apogee_km": 0.0,
         "inclination_deg": 55.1128,
-        "tle_age_hours": 20.87
+        "tle_age_hours": 40.14
       },
       {
         "norad_id": "28921",
@@ -59,7 +59,7 @@
         "perigee_km": 0.0,
         "apogee_km": 0.0,
         "inclination_deg": 64.845,
-        "tle_age_hours": 183550.92
+        "tle_age_hours": 183570.19
       },
       {
         "norad_id": "32260",
@@ -67,8 +67,8 @@
         "object_type": "PAYLOAD",
         "perigee_km": 0.0,
         "apogee_km": 0.0,
-        "inclination_deg": 54.2304,
-        "tle_age_hours": 20.23
+        "inclination_deg": 54.2311,
+        "tle_age_hours": 15.57
       },
       {
         "norad_id": "32711",
@@ -76,8 +76,8 @@
         "object_type": "PAYLOAD",
         "perigee_km": 0.0,
         "apogee_km": 0.0,
-        "inclination_deg": 54.5198,
-        "tle_age_hours": 22.28
+        "inclination_deg": 54.52,
+        "tle_age_hours": 17.61
       },
       {
         "norad_id": "41328",
@@ -85,8 +85,8 @@
         "object_type": "PAYLOAD",
         "perigee_km": 0.0,
         "apogee_km": 0.0,
-        "inclination_deg": 55.642,
-        "tle_age_hours": 16.95
+        "inclination_deg": 55.6422,
+        "tle_age_hours": 36.22
       }
     ],
     "conjunctions": []
