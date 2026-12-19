@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-19T16:14:53.972520+00:00",
+  "generated_at_utc": "2026-12-19T20:41:49.731397+00:00",
   "leo": {
     "objects": [
       {
@@ -9,7 +9,7 @@
         "perigee_km": 0.0,
         "apogee_km": 0.0,
         "inclination_deg": 51.6317,
-        "tle_age_hours": 7.04
+        "tle_age_hours": 11.49
       },
       {
         "norad_id": "39084",
@@ -18,7 +18,7 @@
         "perigee_km": 0.0,
         "apogee_km": 0.0,
         "inclination_deg": 98.2109,
-        "tle_age_hours": 4.22
+        "tle_age_hours": 8.66
       },
       {
         "norad_id": "43013",
@@ -27,7 +27,7 @@
         "perigee_km": 0.0,
         "apogee_km": 0.0,
         "inclination_deg": 98.7395,
-        "tle_age_hours": 5.49
+        "tle_age_hours": 9.94
       },
       {
         "norad_id": "49260",
@@ -36,7 +36,7 @@
         "perigee_km": 0.0,
         "apogee_km": 0.0,
         "inclination_deg": 98.2089,
-        "tle_age_hours": 5.04
+        "tle_age_hours": 9.49
       }
     ],
     "conjunctions": []
@@ -50,7 +50,7 @@
         "perigee_km": 0.0,
         "apogee_km": 0.0,
         "inclination_deg": 55.1209,
-        "tle_age_hours": 8.43
+        "tle_age_hours": 12.88
       },
       {
         "norad_id": "28921",
@@ -59,7 +59,7 @@
         "perigee_km": 0.0,
         "apogee_km": 0.0,
         "inclination_deg": 64.845,
-        "tle_age_hours": 183937.06
+        "tle_age_hours": 183941.51
       },
       {
         "norad_id": "32260",
@@ -68,7 +68,7 @@
         "perigee_km": 0.0,
         "apogee_km": 0.0,
         "inclination_deg": 54.2426,
-        "tle_age_hours": 11.51
+        "tle_age_hours": 15.95
       },
       {
         "norad_id": "32711",
@@ -77,7 +77,7 @@
         "perigee_km": 0.0,
         "apogee_km": 0.0,
         "inclination_deg": 54.5228,
-        "tle_age_hours": 25.49
+        "tle_age_hours": 29.94
       },
       {
         "norad_id": "41328",
@@ -86,7 +86,7 @@
         "perigee_km": 0.0,
         "apogee_km": 0.0,
         "inclination_deg": 55.653,
-        "tle_age_hours": 8.22
+        "tle_age_hours": 12.67
       }
     ],
     "conjunctions": []
